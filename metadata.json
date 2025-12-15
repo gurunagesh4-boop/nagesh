@@ -1,0 +1,5 @@
+{
+  "name": "DroidShield AI",
+  "description": "A next-generation Android malware detection system powered by Gemini. Analyzes application manifests and behavioral patterns to identify zero-day threats and malicious code.",
+  "requestFramePermissions": []
+}
